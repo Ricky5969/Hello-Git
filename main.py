@@ -1,6 +1,7 @@
-def main():
-    print("Hello from hello-git!")
+for i in range(5):
+    print(f"Interation {i}")
+
+print("Loop completed.")
 
 
-if __name__ == "__main__":
-    main()
+
